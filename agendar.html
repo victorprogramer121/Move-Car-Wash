@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Move Car Wash | Dados do carro</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+  <header class="topo">
+    <h1>Move Car Wash</h1>
+    <p>Lavagem simples &middot; R$ 50,00</p>
+  </header>
+
+  <main class="container">
+    <!-- Formulário -->
+    <section id="area-form" class="card">
+      <h2>Dados do carro</h2>
+
+      <div class="resumo">
+        <p><strong>Data:</strong> <span id="resumo-data"></span></p>
+        <p><strong>Horário:</strong> <span id="resumo-hora"></span></p>
+        <p><strong>Valor:</strong> <span id="resumo-valor"></span></p>
+        <p><strong>Serviço:</strong> Lavagem simples</p>
+      </div>
+
+      <form id="form-agendamento" novalidate>
+        <div class="campo">
+          <label for="nome">Seu nome</label>
+          <input type="text" id="nome" name="nome" maxlength="100"
+                 placeholder="Ex.: João Silva" autocomplete="name" required>
+        </div>
+
+        <div class="campo">
+          <label for="placa">Placa do carro</label>
+          <input type="text" id="placa" name="placa" maxlength="7"
+                 placeholder="ABC1D23" autocapitalize="characters"
+                 autocomplete="off" required>
+        </div>
+
+        <div class="campo">
+          <label for="modelo">Modelo do carro</label>
+          <select id="modelo" name="modelo" required>
+            <option value="" selected disabled>Selecione...</option>
+            <option value="hatch">Hatch</option>
+            <option value="sedan">Sedan</option>
+            <option value="suv">SUV</option>
+            <option value="caminhonete">Caminhonete</option>
+          </select>
+        </div>
+
+        <p id="mensagem" class="mensagem" hidden></p>
+
+        <button type="submit" id="btn-confirmar" class="btn">Confirmar agendamento</button>
+        <a href="index.html" class="link-voltar">&larr; Escolher outro horário</a>
+      </form>
+    </section>
+
+    <!-- Confirmação (aparece depois de agendar) -->
+    <section id="area-sucesso" class="card" hidden>
+      <h2>Agendamento confirmado!</h2>
+      <p class="subtitulo">Anote os dados abaixo e chegue no horário combinado.</p>
+      <div id="dados-sucesso" class="resumo"></div>
+      <p class="subtitulo">O pagamento será feito no local.</p>
+      <a href="index.html" class="btn btn-link">Voltar ao início</a>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Move Car Wash &copy; 2026</p>
+  </footer>
+
+  <script type="module" src="js/agendar.js"></script>
+</body>
+</html>
