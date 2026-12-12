@@ -79,7 +79,7 @@ h2 {
 /* ---------- Logo 3D girando (dentro do .topo) ---------- */
 .logo-3d {
   position: relative;
-  width: min(300px, 78vw);
+  width: min(420px, 78vw);
   aspect-ratio: 755 / 210;
   margin: 0 auto;
   perspective: 900px;
