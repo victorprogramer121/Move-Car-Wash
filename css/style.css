@@ -133,6 +133,12 @@ h2 {
   text-transform: uppercase;
 }
 
+.texto {
+  text-align: center;
+  margin: 0;
+  padding: 0 20px;
+}
+
 /* ---------- Conteúdo ---------- */
 .container {
   flex: 1;
